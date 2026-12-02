@@ -1,17 +1,18 @@
-# nomeprojeto
+# JogoTermo desenvolvido em Flutter
 
-A new Flutter project.
+Projeto desenvolvido pela estudante Mariana Viganó sob orientação do professor Vinícius Bortolini (SIAPE 1279203) na disciplina de Programação Mobile.
 
-## Getting Started
+## Sobre o projeto
 
-This project is a starting point for a Flutter application.
+O Termo é um jogo diário de adivinhação de palavras em português, inspirado no fenômeno mundial Wordle. Minimalista e viciante, o jogo desafia o vocabulário e o raciocínio lógico do jogador ao propor a descoberta de uma palavra secreta de cinco letras em no máximo seis tentativas.
 
-A few resources to get you started if this is your first Flutter project:
+Como funciona:
+A cada rodada, o jogador digita uma palavra válida de cinco letras e pressiona "Enter". O tabuleiro então revela pistas visuais por meio de cores nos blocos das letras:
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+Verde: A letra faz parte da palavra e está na posição correta.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Amarelo: A letra existe na palavra, mas está na posição errada.
+
+Cinza (ou escuro): A letra não faz parte da palavra do dia.
+
+Com base nessas deduções, o jogador vai eliminando possibilidades e ajustando seus palpites até acertar a palavra ou esgotar as seis chances. A acentuação e a cedilha são preenchidas automaticamente pelo jogo quando a palavra correta é submetida.
